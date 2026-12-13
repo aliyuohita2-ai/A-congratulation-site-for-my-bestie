@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farouq Graduated!</title>
+    <style>
+    body {
+      background: #0f1a30;      /* dark navy */
+      color: #e8ecf5;           /* light text */
+      font-family: Georgia, serif;
+      font-size: 18px;
+      line-height: 1.6;
+      max-width: 700px;         /* keeps lines easy to read */
+      margin: 0 auto;           /* centres the page */
+      padding: 24px;
+    }
+
+    h1 {
+      color: #e0b04f;           /* gold */
+      font-size: 2.5rem;
+    }
+        .term {
+      background: #17233d;
+      border: 1px solid #2a3a5c;
+      border-radius: 10px;
+      padding: 18px;
+      font-family: Consolas, Menlo, monospace;
+      font-size: 14px;
+      line-height: 1.8;
+      overflow-x: auto;         /* scroll sideways if a line is too long */
+      margin-bottom: 30px;
+    }
+    .cmd { color: #e0b04f; }    /* gold */
+    .err { color: #ff7b72; }    /* red */
+    .dim { color: #93a0bb; }    /* grey */
+    .ok  { color: #e0b04f; font-weight: bold; }
+        .reveal {
+      opacity: 0;                    /* invisible at first */
+      transition: opacity 1s;        /* fade over 1 second */
+    }
+    .reveal.show {
+      opacity: 1;                    /* fully visible */
+    }
+        button {
+      background: #e0b04f;
+      color: #0f1a30;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 16px;
+      font-size: 16px;
+      cursor: pointer;          /* shows a hand when you hover */
+      margin-top: 10px;
+    }
+    #joke {
+      color: #e0b04f;
+      margin-top: 14px;
+      min-height: 1.6em;        /* stops the page jumping when text appears */
+    }
+        h2 {
+      font-size: 1.6rem;
+      margin-top: 60px;
+    }
+    ol.steps {
+      list-style: none;             /* remove the default numbers */
+      padding-left: 0;
+      border-left: 2px solid #2a3a5c;
+    }
+    ol.steps li {
+      padding: 0 0 22px 24px;
+    }
+    ol.steps b {
+      display: block;               /* puts the title on its own line */
+      color: #e0b04f;
+      font-size: 1.15rem;
+    }
+    ol.steps span {
+      color: #93a0bb;
+    }
+    blockquote {
+      background: #17233d;
+      border-left: 3px solid #e0b04f;
+      border-radius: 4px;
+      margin: 14px 0;
+      padding: 16px 18px;
+    }
+    blockquote footer {
+      color: #93a0bb;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+        .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 1;            /* makes every photo a square */
+      object-fit: cover;          /* crops neatly instead of stretching */
+      border-radius: 6px;
+    }
+    .end {
+      margin-top: 60px;
+      padding-top: 20px;
+      border-top: 1px solid #2a3a5c;
+      color: #93a0bb;
+    }
+        form { margin-top: 14px; }
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      color: #93a0bb;
+      font-size: 0.95rem;
+    }
+    input, textarea {
+      width: 100%;
+      background: #17233d;
+      color: #e8ecf5;
+      border: 1px solid #2a3a5c;
+      border-radius: 6px;
+      padding: 12px;
+      font-family: inherit;
+      font-size: 16px;            /* 16px stops phones zooming in */
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid #e0b04f; /* gold ring shows where you are typing */
+      border-color: #e0b04f;
+    }
+    .count {
+      text-align: right;
+      color: #93a0bb;
+      font-size: 0.85rem;
+      margin-top: 4px;
+    }
+    #formNote { margin-top: 14px; color: #e0b04f; min-height: 1.6em; }
+        .cert-img {
+      width: 100%;
+      border: 2px solid #e0b04f;
+      border-radius: 6px;
+    }
+    a { color: #e0b04f; }
+        .emojis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .emojis button {
+      background: #17233d;
+      border: 1px solid #2a3a5c;
+      font-size: 22px;
+      padding: 6px 10px;
+      margin-top: 0;
+    }
+    .emojis button:hover {
+      border-color: #e0b04f;
+    }
+  </style>
+</head>
+<body>
+  <div class="term" id="term"></div>
+  <div class="reveal" id="reveal">
+    <h1>He actually did it, Farouq! 🎓</h1>
+    <p>Officially a Computer Scientist. Unofficially, the family's free Wi-Fi support.</p>
+        <button id="cert" type="button">Download certificate</button>
+    <div id="joke"></div>
+  </div>
+
+</body>
+  <h2>The journey (as remembered by us)</h2>
+  <ol class="steps">
+    <li><b>Day one</b><span>Said "how hard can it be?" with total confidence.</span></li>
+    <li><b>The first all-nighter</b><span>One missing semicolon. Found at 4 a.m. Pain.</span></li>
+    <li><b>The final project</b><span>Worked perfectly until the presentation. Then it worked again. Nobody knows why.</span></li>
+    <li><b>Graduation day</b><span>Free at last, until someone asks you to fix their phone.</span></li>
+  </ol>
+
+  <h2>Things Farouq can now say</h2>
+  <ul>
+    <li>"I have a degree in this."</li>
+    <li>"Have you tried turning it off and on again?" (now with authority)</li>
+    <li>"It works on my machine."</li>
+  </ul>
+
+<h2>Messages for Farouq</h2>
+
+<div id="messages">                      <!-- ← ADD this opening line -->
+
+  <blockquote>
+    "Congrats, Farouq! ..."
+    <footer>From your bestie, Abdullahi</footer>
+  </blockquote>
+
+  <blockquote>
+    "congratulations to you bestie!"
+    <footer>Name</footer>
+  </blockquote>
+
+</div>                                   <!-- ← ADD this closing line -->
+
+<h2>Leave a message for Farouq</h2>
+<form id="msgForm">
+  <form id="msgForm">
+    <label for="name">Your name</label>
+    <input id="name" type="text" required maxlength="40" placeholder="e.g. Aliyu">
+
+    <label for="msg">Your message</label>
+    <textarea id="msg" required maxlength="200" rows="4" placeholder="Say something nice (or funny)…"></textarea>
+        <div class="emojis" id="emojis">
+      <button type="button" data-e="🎉">🎉</button>
+      <button type="button" data-e="🎓">🎓</button>
+      <button type="button" data-e="😂">😂</button>
+      <button type="button" data-e="❤️">❤️</button>
+      <button type="button" data-e="🙌">🙌</button>
+      <button type="button" data-e="🔥">🔥</button>
+      <button type="button" data-e="👏">👏</button>
+      <button type="button" data-e="💻">💻</button>
+    </div>
+    <div class="count" id="count">0 / 200</div>
+
+    <button type="submit">Send message</button>
+    <div id="formNote" role="status"></div>
+  </form>
+    <h2>Photos</h2>
+  <div class="gallery">
+    <img src="photos/photo.jpeg">
+    <img src="photos/photo 1.jpeg">
+    <img src="photos/photo 2.jpeg">
+    <img src="photos/photo 4.jpeg" alt="Farouq on graduation day">
+  </div>
+
+  <p class="end">With love, from your bestie. Go build something great (and keep your tabs under 47).</p>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script>
+    // Each line is [colour label, text]
+    var lines = [
+      ['cmd', '$ npm run graduate'],
+      ['err', 'ERROR: sleep not found'],
+      ['err', 'ERROR: assignment due in 5 minutes (it was due 5 minutes ago)'],
+      ['err', 'WARNING: 47 tabs open, 46 are Stack Overflow'],
+      ['err', 'ERROR: works on my machine'],
+      ['dim', '> googling the error… done'],
+      ['dim', '> copying the fix… done'],
+      ['dim', '> understanding the fix… skipped'],
+      ['ok',  '✔ Build succeeded: BSc Computer Science']
+    ];
+
+    var term = document.getElementById('term');  // find the terminal box
+    var i = 0;                                   // which line we are on
+
+    function nextLine() {
+      if (i >= lines.length) {
+        document.getElementById('reveal').classList.add('show');
+        if (window.confetti) {
+          confetti({ particleCount: 150, spread: 80, origin: { y: 0.6 } });
+        }
+        return;
+      }
+
+      var div = document.createElement('div');   // make a new empty box
+      div.className = lines[i][0];               // give it its colour label
+      term.appendChild(div);                     // put it inside the terminal
+
+      var text = lines[i][1];
+      var j = 0;                                 // how many letters shown
+      i = i + 1;
+
+      function typeLetter() {
+        div.textContent = text.slice(0, j);      // show the first j letters
+        j = j + 1;
+        if (j <= text.length) {
+          setTimeout(typeLetter, 20);            // wait 20ms, then next letter
+        } else {
+          setTimeout(nextLine, 300);             // line done, start the next
+        }
+      }
+      typeLetter();
+    }
+
+    nextLine();                                  // start everything
+        var jokes = [
+      'Downloading… 1%… 1%… still 1%.',
+      'Error 404: certificate not found. Collect the real one at the ceremony.',
+      'Please allow 4 years for this download to finish. (Done! Congratulations.)'
+    ];
+    var k = 0;                                   // which joke is next
+
+    document.getElementById('cert').addEventListener('click', function () {
+      document.getElementById('joke').textContent = jokes[k % jokes.length];
+      k = k + 1;
+    });    // 1. Connect to the database
+    var SUPABASE_URL = 'https://zhbpwmleajmatoaiodqs.supabase.co';
+    var SUPABASE_KEY = 'sb_publishable_Z3ipwKHMkkVdzh1NBOXTDQ_AuWlNfvc';
+    var db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+    var form = document.getElementById('msgForm');
+    var msg = document.getElementById('msg');
+    var count = document.getElementById('count');
+    var note = document.getElementById('formNote');
+    var box = document.getElementById('messages');
+
+    // 2. A helper that builds one message card
+    function addCard(name, text) {
+      var card = document.createElement('blockquote');
+      card.textContent = '"' + text + '"';
+      var foot = document.createElement('footer');
+      foot.textContent = 'From ' + name;
+      card.appendChild(foot);
+      box.appendChild(card);
+      return card;
+    }
+
+    // 3. When the page opens, load every saved message
+    async function loadMessages() {
+      var result = await db
+        .from('messages')
+        .select('name, message')
+        .order('created_at', { ascending: true });
+
+      if (result.error) {
+        console.log(result.error);
+        return;
+      }
+      result.data.forEach(function (row) {
+        addCard(row.name, row.message);
+      });
+    }
+    loadMessages();
+
+    // 4. Letter counter
+    msg.addEventListener('input', function () {
+      count.textContent = msg.value.length + ' / 200';
+    });
+        // Emoji buttons: add the emoji where the cursor is
+    document.getElementById('emojis').addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) return;
+
+      var emoji = btn.dataset.e;                          // the emoji on the button
+      if (msg.value.length + emoji.length > 200) return;  // no room left
+
+      var start = msg.selectionStart;                     // cursor position
+      var end = msg.selectionEnd;
+      msg.value = msg.value.slice(0, start) + emoji + msg.value.slice(end);
+
+      msg.focus();                                        // put the cursor back
+      msg.selectionStart = msg.selectionEnd = start + emoji.length;
+      count.textContent = msg.value.length + ' / 200';
+    });
+
+    // 5. When someone sends a message, save it
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      var name = document.getElementById('name').value.trim();
+      var text = msg.value.trim();
+      if (!name || !text) {
+        note.textContent = 'Please fill in both boxes.';
+        return;
+      }
+
+      note.textContent = 'Sending…';
+      var result = await db.from('messages').insert({ name: name, message: text });
+
+      if (result.error) {
+        console.log(result.error);
+        note.textContent = 'Sorry, something went wrong. Please try again.';
+        return;
+      }
+
+      var card = addCard(name, text);
+      form.reset();
+      count.textContent = '0 / 200';
+      note.textContent = 'Thank you! Your message was saved. 🎉';
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.confetti) confetti({ particleCount: 80, spread: 60 });
+    });
+    // When the form is sent
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();                       // stop the page reloading
+
+      var name = document.getElementById('name').value.trim();
+      var text = msg.value.trim();
+      if (!name || !text) {
+        note.textContent = 'Please fill in both boxes.';
+        return;
+      }
+
+      var card = document.createElement('blockquote');
+      card.textContent = '"' + text + '"';
+      var foot = document.createElement('footer');
+      foot.textContent = 'From ' + name;
+      card.appendChild(foot);
+      document.getElementById('messages').appendChild(card);
+
+      form.reset();                             // clear the boxes
+      count.textContent = '0 / 200';
+      note.textContent = 'Thank you! Your message was added. 🎉';
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.confetti) confetti({ particleCount: 80, spread: 60 });
+    });
+  </script>
+</html>
