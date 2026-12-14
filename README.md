@@ -3,7 +3,7 @@ A funny graduation tribute website for my bestie, with a typing terminal, confet
 
 A funny one-page tribute website celebrating Farouq (Omeiza) Yakubu's BSc in Computer Science. I built it as a gift for my bestie, and it's my first project with a real database.
 
-**Live site:** [PASTE YOUR GITHUB PAGES LINK HERE]
+**Live site:** https://aliyuohita2-ai.github.io/A-congratulation-site-for-my-bestie/
 
 ## What's on the page
 
